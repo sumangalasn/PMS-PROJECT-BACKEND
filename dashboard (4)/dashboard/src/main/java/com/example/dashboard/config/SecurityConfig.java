@@ -19,7 +19,25 @@ public class SecurityConfig {
         http
                 .csrf(csrf -> csrf.disable())
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers("/api/auth/login", "/api/auth/signup", "/api/auth/**","/api/admin/projects/**","/api/admin/clients/**").permitAll()
+                        .requestMatchers("/api/auth/login",
+                                "/api/auth/signup",
+                                "/api/auth/**",
+                                "/api/admin/projects/**",
+                                "/api/admin/clients/**",
+                                "/api/admin/sticky-notes/**",
+                                "/api/admin/payments/**",
+                                "/api/admin/tasks/**",
+                                "/api/admin/invoices/**",
+                                "/api/admin/estimates/**",
+                                "/api/admin/employees/**",
+                                "/api/admin/expenses/**",
+                                "/api/admin/notices/**",
+                                "/api/admin/task-reports/**",
+                                "/api/admin/time-logs/**",
+                                "/api/admin/events/**",
+                                "/api/admin/tickets/**",
+                                "/api/admin/time-log-report/**",
+                                "/api/admin/notices").permitAll()
 
 
                         .anyRequest().authenticated()
